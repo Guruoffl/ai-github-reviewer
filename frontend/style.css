@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background: #22c55e;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+pre {
+    margin-top: 30px;
+    text-align: left;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
